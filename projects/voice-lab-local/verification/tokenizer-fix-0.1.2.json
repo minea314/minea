@@ -1,0 +1,47 @@
+{
+  "version": "0.1.2",
+  "fault_observed": "Android Pattern rejects UNICODE_CHARACTER_CLASS flag during tokenizer construction",
+  "production_pattern_flags": 64,
+  "unsupported_android_flag_used": false,
+  "explicit_whitespace_properties": [
+    "IsWhite_Space"
+  ],
+  "hf_tokenizers_version": "0.21.4",
+  "full_token_sequence_cases_passed": 212,
+  "includes_exact_user_screenshot_target": true,
+  "tokenizer_sha256": "c8e344fb99b05f0a3f8a126a137d6a21a4af73470548c1a4031c89935e67713d",
+  "native_pipeline": {
+    "frames": 46,
+    "provider": "onnxruntime_cpu_local",
+    "audioSeconds": 3.58,
+    "truncated": false,
+    "elapsedSeconds": 11.594132318
+  },
+  "cancel_cleanup_passed": true,
+  "host_cancel_milliseconds": 2,
+  "android_device_executed": false,
+  "screenshot_target_native_pipeline": {
+    "requested_text": "충전 속도가 느려 불편하셨겠습니다. 잠시만 기다려 주시면 담당자에게 연결해 드리겠습니다.",
+    "frames": 73,
+    "provider": "onnxruntime_cpu_local",
+    "audioSeconds": 5.74,
+    "truncated": false,
+    "elapsedSeconds": 14.186957276
+  },
+  "screenshot_target_wave_signal": {
+    "sample_rate": 24000,
+    "channels": 1,
+    "pcm_bits": 16,
+    "samples": 137760,
+    "peak": 0.477874755859375,
+    "rms": 0.05532644431456231,
+    "clipped_samples": 0
+  },
+  "screenshot_target_cancel_milliseconds": 3,
+  "reference_note": "Official internal reference, not the user's recording; actual phone and speaker similarity untested.",
+  "_provenance": {
+    "status": "historical_development_record",
+    "rerun_during_repository_import": false,
+    "note": "Original build, test, APK and signing results are retained as historical evidence, not results of the current repository import."
+  }
+}

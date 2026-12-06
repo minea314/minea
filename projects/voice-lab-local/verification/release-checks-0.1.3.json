@@ -1,0 +1,26 @@
+{
+  "version": "0.1.3",
+  "version_code": 4,
+  "runtime": "1.24.3",
+  "same_signing_certificate_as_0_1_2": true,
+  "apk_zip_16k_alignment": true,
+  "native_libraries_unchanged_from_verified_0_1_2": true,
+  "lint_errors": 0,
+  "lint_warnings": 13,
+  "lint_warning_ids": {
+    "ChromeOsAbiSupport": 1,
+    "DataExtractionRules": 1,
+    "StaticFieldLeak": 1,
+    "UsableSpace": 1,
+    "SetTextI18n": 9
+  },
+  "apk_bytes": 26394376,
+  "apk_sha256": "8e8e22f44dbc22cb438c22aaa43c1b855c4a7aae2fc405497f485145bbbc1dc9",
+  "sonic_attribution_packaged": true,
+  "physical_s26_tested": false,
+  "_provenance": {
+    "status": "historical_development_record",
+    "rerun_during_repository_import": false,
+    "note": "Original build, test, APK and signing results are retained as historical evidence, not results of the current repository import."
+  }
+}

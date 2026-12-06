@@ -1,0 +1,25 @@
+{
+  "test_kind": "host ICU4C backend surrogate, not Android/device execution",
+  "icu_library": "libicui18n.so.76",
+  "cases": 212,
+  "production_java_flags": 64,
+  "native_icu_flags": 0,
+  "original_icu_matches_hf_split": true,
+  "production_portable_icu_matches_hf_split": true,
+  "android_device_executed": false,
+  "covers": [
+    "Korean",
+    "conditioned user text",
+    "Unicode whitespace",
+    "nearby non-whitespace",
+    "Unicode case folding",
+    "mixed scripts",
+    "emoji",
+    "newlines"
+  ],
+  "_provenance": {
+    "status": "historical_development_record",
+    "rerun_during_repository_import": false,
+    "note": "Original build, test, APK and signing results are retained as historical evidence, not results of the current repository import."
+  }
+}

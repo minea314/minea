@@ -1,0 +1,70 @@
+{
+  "schema": "happycall-voice-lab-model-v1",
+  "repository": "ASLP-lab/M5-TTS-50M-ONNX",
+  "revision": "6a009494173b36257c1dc8611625956de08b27f3",
+  "license": "Apache-2.0",
+  "encoder_sha256": "ae0364957dd52df283e88baea8ea09d1f1f34b579cd53d2806b38290ebc03b57",
+  "total_bytes": 1399848565,
+  "files": [
+    {
+      "name": "manifest.json",
+      "bytes": 535,
+      "sha256": "17818a7d9e695c3953cdb5b05302df103981c94815b937a4db5c553067901dcd",
+      "url": "https://huggingface.co/ASLP-lab/M5-TTS-50M-ONNX/resolve/6a009494173b36257c1dc8611625956de08b27f3/manifest.json"
+    },
+    {
+      "name": "codec_identity.json",
+      "bytes": 91,
+      "sha256": "295c4e2fe834b73c8a6523dde1bf316b2c8fb5784773f9e423a85e427c861d68",
+      "url": "https://huggingface.co/ASLP-lab/M5-TTS-50M-ONNX/resolve/6a009494173b36257c1dc8611625956de08b27f3/codec_identity.json"
+    },
+    {
+      "name": "codec_cached.json",
+      "bytes": 3234,
+      "sha256": "2098e7439145aec44b6ae334610c8e97ccc29521f153944eebcb84e4cb59ca2a",
+      "url": "https://huggingface.co/ASLP-lab/M5-TTS-50M-ONNX/resolve/6a009494173b36257c1dc8611625956de08b27f3/codec_cached.json"
+    },
+    {
+      "name": "tokenizer.json",
+      "bytes": 17524745,
+      "sha256": "c8e344fb99b05f0a3f8a126a137d6a21a4af73470548c1a4031c89935e67713d",
+      "url": "https://huggingface.co/ASLP-lab/M5-TTS-50M-ONNX/resolve/6a009494173b36257c1dc8611625956de08b27f3/tokenizer.json"
+    },
+    {
+      "name": "audio_embeddings.npy",
+      "bytes": 67207296,
+      "sha256": "5c0e175c1feae525d66931dd81d727cb4f244f70121504c5d014f250afc51551",
+      "url": "https://huggingface.co/ASLP-lab/M5-TTS-50M-ONNX/resolve/6a009494173b36257c1dc8611625956de08b27f3/audio_embeddings.npy"
+    },
+    {
+      "name": "text_embeddings.npy",
+      "bytes": 266223744,
+      "sha256": "39c3849c8bbad6c94bb8e33784453d0af069335ac85da353419d7b41144afdb5",
+      "url": "https://huggingface.co/ASLP-lab/M5-TTS-50M-ONNX/resolve/6a009494173b36257c1dc8611625956de08b27f3/text_embeddings.npy"
+    },
+    {
+      "name": "backbone.onnx",
+      "bytes": 121797179,
+      "sha256": "103fc4f5ff86cd19d11d1e45126cf001996824e6db40ca3577c9e8c9a330b7df",
+      "url": "https://huggingface.co/ASLP-lab/M5-TTS-50M-ONNX/resolve/6a009494173b36257c1dc8611625956de08b27f3/backbone.onnx"
+    },
+    {
+      "name": "depth_frame.onnx",
+      "bytes": 279994967,
+      "sha256": "44e8be816445e4574007628cfbf5af6c088f5f5c0b37218d112c6b333d739b82",
+      "url": "https://huggingface.co/ASLP-lab/M5-TTS-50M-ONNX/resolve/6a009494173b36257c1dc8611625956de08b27f3/depth_frame.onnx"
+    },
+    {
+      "name": "codec_encoder.onnx",
+      "bytes": 190632314,
+      "sha256": "ae0364957dd52df283e88baea8ea09d1f1f34b579cd53d2806b38290ebc03b57",
+      "url": "https://huggingface.co/ASLP-lab/M5-TTS-50M-ONNX/resolve/6a009494173b36257c1dc8611625956de08b27f3/codec_encoder.onnx"
+    },
+    {
+      "name": "codec_decoder_cached.onnx",
+      "bytes": 456464460,
+      "sha256": "8de33020e2add01361c05bf6ab6b9a0a2a11ba5a924deaa933e27b844e0a845d",
+      "url": "https://huggingface.co/ASLP-lab/M5-TTS-50M-ONNX/resolve/6a009494173b36257c1dc8611625956de08b27f3/codec_decoder_cached.onnx"
+    }
+  ]
+}

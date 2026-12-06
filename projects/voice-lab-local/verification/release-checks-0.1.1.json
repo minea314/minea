@@ -1,0 +1,42 @@
+{
+  "version": "0.1.1",
+  "version_code": 2,
+  "runtime": "1.24.3",
+  "same_signing_certificate_as_0_1_0": true,
+  "apk_zip_16k_alignment": true,
+  "native_libraries": [
+    {
+      "name": "libonnxruntime.so",
+      "sha256": "4d2318b3849abb8862133d3068fc7e807ed8b2671cc6d83657fff2fcb9e1caad",
+      "elf_load_alignments": [
+        "0x4000",
+        "0x4000",
+        "0x4000"
+      ],
+      "identical_to_1_24_3": true
+    },
+    {
+      "name": "libonnxruntime4j_jni.so",
+      "sha256": "5c032a6547e3c33671c07d885af59f1bddd92eb72c595ae8d80db5bbe3fdd2ef",
+      "elf_load_alignments": [
+        "0x4000",
+        "0x4000"
+      ],
+      "identical_to_1_24_3": true
+    }
+  ],
+  "lint_errors": 0,
+  "lint_warnings": 11,
+  "apk_bytes": 26531029,
+  "apk_sha256": "14a81e8aab55a906d1fe9df9c4ccebb8946bd9491450de3cf14e5e20ef3bb503",
+  "physical_s26_tested": false,
+  "source_compatibility_reports": [
+    "https://github.com/microsoft/onnxruntime/issues/27282",
+    "https://github.com/k2-fsa/sherpa-onnx/issues/3490"
+  ],
+  "_provenance": {
+    "status": "historical_development_record",
+    "rerun_during_repository_import": false,
+    "note": "Original build, test, APK and signing results are retained as historical evidence, not results of the current repository import."
+  }
+}

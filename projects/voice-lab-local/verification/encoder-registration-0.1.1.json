@@ -1,0 +1,86 @@
+{
+  "runtime": "1.24.3",
+  "new_reference_seconds_limit": 6,
+  "boundary_checks_passed": 9,
+  "reference_codes_identical_to_1_23_2": true,
+  "baseline_1_23_2_memory_probes": [
+    {
+      "seconds": 4.32,
+      "mode": "baseline",
+      "peak_rss_kib": 571248,
+      "exit": 0,
+      "killed_for_limit": false,
+      "wall": 2.76116778600408
+    },
+    {
+      "seconds": 10,
+      "mode": "baseline",
+      "peak_rss_kib": 902632,
+      "exit": 0,
+      "killed_for_limit": false,
+      "wall": 2.8363016649964266
+    },
+    {
+      "seconds": 20,
+      "mode": "baseline",
+      "peak_rss_kib": 1429568,
+      "exit": 0,
+      "killed_for_limit": false,
+      "wall": 4.876397102998453
+    },
+    {
+      "seconds": 4.32,
+      "mode": "compact",
+      "peak_rss_kib": 585636,
+      "exit": 0,
+      "killed_for_limit": false,
+      "wall": 2.8624648350014468
+    },
+    {
+      "seconds": 6,
+      "mode": "compact",
+      "peak_rss_kib": 663808,
+      "exit": 0,
+      "killed_for_limit": false,
+      "wall": 3.2507361530006165
+    }
+  ],
+  "updated_runtime_probes": [
+    {
+      "name": "6s-1.24.3",
+      "peak_rss_kib": 776444,
+      "exit": 0,
+      "killed_for_limit": false,
+      "wall_seconds": 3.568243033994804
+    },
+    {
+      "name": "pipeline-1.24.3",
+      "peak_rss_kib": 1582420,
+      "exit": 0,
+      "killed_for_limit": false,
+      "wall_seconds": 14.143146960006561
+    }
+  ],
+  "korean_synthesis": {
+    "frames": 46,
+    "provider": "onnxruntime_cpu_local",
+    "audioSeconds": 3.58,
+    "truncated": false,
+    "elapsedSeconds": 11.74011797
+  },
+  "wave_signal": {
+    "rate": 24000,
+    "channels": 1,
+    "samples": 85920,
+    "duration": 3.58,
+    "peak": 0.62225341796875,
+    "rms": 0.08742422665178674,
+    "clipped_samples": 0
+  },
+  "measurement_note": "Host Linux x86_64 process RSS sampled every20ms; not Android or physical S26 measurements.6-second fixture repeats a reference solely for memory/load validation.",
+  "_provenance": {
+    "status": "historical_development_record",
+    "rerun_during_repository_import": false,
+    "note": "Original build, test, APK and signing results are retained as historical evidence, not results of the current repository import."
+  }
+}

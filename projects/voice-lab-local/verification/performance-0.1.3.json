@@ -1,0 +1,88 @@
+{
+  "reference": "Official internal reference; not the user's voice",
+  "host_only_not_android": true,
+  "already_warm_without_prefix_cache": {
+    "reference_cache_tensor_bytes": 3834496,
+    "elapsed_seconds": 9.587557687,
+    "audio_seconds": 5.74,
+    "decode_seconds": 4.97604385,
+    "model_load_seconds": 3.085e-06,
+    "text_to_codes_seconds": 4.611510752,
+    "frames": 73,
+    "reused_synthesis": true,
+    "truncated": false,
+    "reference_frames_reused": 0
+  },
+  "decoder_boundary_and_voice_cases": [
+    {
+      "reference_frames": 15,
+      "same_samples": true,
+      "changed_voice_invalidated": true,
+      "reused_frames": 0
+    },
+    {
+      "reference_frames": 16,
+      "same_samples": true,
+      "changed_voice_invalidated": true,
+      "reused_frames": 16
+    },
+    {
+      "reference_frames": 17,
+      "same_samples": true,
+      "changed_voice_invalidated": true,
+      "reused_frames": 16
+    },
+    {
+      "reference_frames": 32,
+      "same_samples": true,
+      "changed_voice_invalidated": true,
+      "reused_frames": 32
+    },
+    {
+      "reference_frames": 35,
+      "same_samples": true,
+      "changed_voice_invalidated": true,
+      "reused_frames": 32
+    },
+    {
+      "reference_frames": 54,
+      "same_samples": true,
+      "changed_voice_invalidated": true,
+      "reused_frames": 48
+    }
+  ],
+  "cancel_cleanup_and_restart": true,
+  "already_warm_with_prefix_cache": {
+    "reference_cache_tensor_bytes": 3834496,
+    "elapsed_seconds": 8.378312743,
+    "audio_seconds": 5.74,
+    "decode_seconds": 3.394333651,
+    "model_load_seconds": 3.155e-06,
+    "text_to_codes_seconds": 4.983975937,
+    "frames": 73,
+    "reused_synthesis": true,
+    "truncated": false,
+    "reference_frames_reused": 48
+  },
+  "cold": {
+    "reference_cache_tensor_bytes": 3834496,
+    "elapsed_seconds": 17.910634945,
+    "audio_seconds": 5.74,
+    "decode_seconds": 6.138822631,
+    "model_load_seconds": 6.630934819,
+    "text_to_codes_seconds": 5.140877495,
+    "frames": 73,
+    "reused_synthesis": false,
+    "truncated": false,
+    "reference_frames_reused": 0
+  },
+  "same_wav_sha256": "ab7b0c81824d6a7d47481a883c27a091235e7563522f9665dcffbdcbfc2e687f",
+  "version": "0.1.3",
+  "previous_0_1_2_wav_identical": true,
+  "measurement_scope": "Single Linux CPU host observation; not a physical S26 benchmark",
+  "_provenance": {
+    "status": "historical_development_record",
+    "rerun_during_repository_import": false,
+    "note": "Original build, test, APK and signing results are retained as historical evidence, not results of the current repository import."
+  }
+}

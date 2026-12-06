@@ -1,0 +1,53 @@
+{
+  "version": "0.2.2",
+  "version_code": 4,
+  "package": "kr.happycall.local",
+  "target_device": "Samsung Galaxy S26 Ultra",
+  "model": "Gemma 4 E2B",
+  "model_included": false,
+  "apk_sha256": "fc313c5f75b58c35017da61a4c75b52e77685997046054ab571eca993a07f74c",
+  "signing_certificate_sha256": "8991474816d5848a70546243dee16e995a20def59f177e1d0e5d4c7dd3660d75",
+  "behavior": {
+    "additional_question_limit": 2,
+    "permission_and_initial_status_question_counted": false,
+    "handoff_after": "customer answer to the second additional question, or earlier explicit/model handoff",
+    "customer_wait_sentence": "말씀해 주신 내용을 확인했습니다. 잠시만 기다려 주세요.",
+    "popup_buttons": [
+      "이어받기",
+      "나중에 확인"
+    ],
+    "summary_input": "customer statements only",
+    "fallback": "complete customer quotes displayed immediately",
+    "summary_spoken_to_customer": false,
+    "dismiss_resumes_ai": false,
+    "actual_phone_line_transfer": false
+  },
+  "verification": {
+    "android_build": "passed",
+    "unit_tests_passed": 53,
+    "test_suites": {
+      "HandoffSummaryTest": 9,
+      "DialoguePolicyTest": 29,
+      "HandoffTrackerTest": 10,
+      "ConversationSessionTest": 5
+    },
+    "apk_v2_signature": "passed",
+    "signing_identity_matches_0_2_1": true,
+    "zip_16kb_alignment": "passed",
+    "native_library": "unchanged from previously verified 16 KB aligned library",
+    "permissions": [
+      "android.permission.RECORD_AUDIO"
+    ],
+    "internet_permission": false,
+    "popup_state_lifecycle": "reviewed in source",
+    "physical_device_popup_test": "not_performed",
+    "physical_device_model_summary": "not_performed",
+    "actual_telephone_call": "not_implemented"
+  },
+  "update": "Historical instruction for the original signed APK only; not applicable to a fresh local debug build. See README.md.",
+  "_provenance": {
+    "status": "historical_development_record",
+    "rerun_during_repository_import": false,
+    "signing_note": "Original APK and certificate hashes refer to the earlier build. The signing key is omitted; new local debug builds use the developer machine signing identity."
+  }
+}

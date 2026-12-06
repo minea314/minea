@@ -1,0 +1,19 @@
+{
+  "version": "0.1.2",
+  "version_code": 3,
+  "runtime": "1.24.3",
+  "same_signing_certificate_as_0_1_1": true,
+  "apk_zip_16k_alignment": true,
+  "native_libraries_unchanged_from_verified_0_1_1": true,
+  "lint_errors": 0,
+  "lint_warnings": 11,
+  "apk_bytes": 26356405,
+  "apk_sha256": "6ef94666f27cbfe9cf57ded855b2c1cc79978acc57a3eec0943fdd476ccd1f98",
+  "physical_s26_tested": false,
+  "android_documentation": "https://developer.android.com/reference/java/util/regex/Pattern",
+  "_provenance": {
+    "status": "historical_development_record",
+    "rerun_during_repository_import": false,
+    "note": "Original build, test, APK and signing results are retained as historical evidence, not results of the current repository import."
+  }
+}

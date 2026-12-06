@@ -1,0 +1,83 @@
+{
+  "version": "13.1.5",
+  "officialProject": "https://github.com/RikkaApps/Shizuku-API",
+  "artifacts": [
+    {
+      "file": "api-13.1.5.aar",
+      "url": "https://repo.maven.apache.org/maven2/dev/rikka/shizuku/api/13.1.5/api-13.1.5.aar",
+      "bytes": 24652,
+      "sha1": "1f760c56493bdbc01462930e75bb325033b36fe2",
+      "sha256": "4def9bde498ef8626614c2fc5db9af4749c86f16f6c33e3f5658d35e70bab59b"
+    },
+    {
+      "file": "api-13.1.5.pom",
+      "url": "https://repo.maven.apache.org/maven2/dev/rikka/shizuku/api/13.1.5/api-13.1.5.pom",
+      "bytes": 1987,
+      "sha1": "0f34afad0c1095b3cd1591e7737e63b3c4b71fbd",
+      "sha256": "1e9d3b6f3a9b95580433f0486f3debb84c42f250e1fdc43a9fdcf121e14bd751"
+    },
+    {
+      "file": "provider-13.1.5.aar",
+      "url": "https://repo.maven.apache.org/maven2/dev/rikka/shizuku/provider/13.1.5/provider-13.1.5.aar",
+      "bytes": 7056,
+      "sha1": "4135b99cae9362fe2f63380230d04a9bcba9be3f",
+      "sha256": "b0f18cd9812464ec171c53cac93a819fe411718a3965c311f01eb4de265381b3"
+    },
+    {
+      "file": "provider-13.1.5.pom",
+      "url": "https://repo.maven.apache.org/maven2/dev/rikka/shizuku/provider/13.1.5/provider-13.1.5.pom",
+      "bytes": 1819,
+      "sha1": "5a883bf7eb21656d38f3e48e8418c98bbe61ce73",
+      "sha256": "3413e9812ea3c3842212aa6eb04b8a785dfc25a2e114a972a0cead1ca003cd46"
+    },
+    {
+      "file": "aidl-13.1.5.aar",
+      "url": "https://repo.maven.apache.org/maven2/dev/rikka/shizuku/aidl/13.1.5/aidl-13.1.5.aar",
+      "bytes": 23673,
+      "sha1": "457504c277d796adea698b80b4e765f98dd0799a",
+      "sha256": "33fe7191cdd69fcb66d649264f3b0c47acb2f3d6343afc05b98dbbff6f221963"
+    },
+    {
+      "file": "aidl-13.1.5.pom",
+      "url": "https://repo.maven.apache.org/maven2/dev/rikka/shizuku/aidl/13.1.5/aidl-13.1.5.pom",
+      "bytes": 1411,
+      "sha1": "7b297b473b72e82af9b86367b3797b103d61230e",
+      "sha256": "068afe284102d3629562e6807423f6d1c8a4eb3dfa62fe241c7163633daaef3a"
+    },
+    {
+      "file": "shared-13.1.5.aar",
+      "url": "https://repo.maven.apache.org/maven2/dev/rikka/shizuku/shared/13.1.5/shared-13.1.5.aar",
+      "bytes": 2614,
+      "sha1": "8c4e73ce466cd27aff10565d2ec49809c258f974",
+      "sha256": "4659642c9339be0a26e9c65bb8648f7ad6d8f4a465f557993ccbc78802381635"
+    },
+    {
+      "file": "shared-13.1.5.pom",
+      "url": "https://repo.maven.apache.org/maven2/dev/rikka/shizuku/shared/13.1.5/shared-13.1.5.pom",
+      "bytes": 1831,
+      "sha1": "3d42afa8fe4f66beef603c288c390d96df941edc",
+      "sha256": "90a416caf523964cec3e533c0f2e9a96ecd5edc0f66888758fd80c285a2f1f7e"
+    },
+    {
+      "file": "annotation-1.3.0.jar",
+      "url": "https://dl.google.com/dl/android/maven2/androidx/annotation/annotation/1.3.0/annotation-1.3.0.jar",
+      "bytes": 31705,
+      "sha1": "021f49f5f9b85fc49de712539f79123119740595",
+      "sha256": "97dc45afefe3a1e421da42b8b6e9f90491477c45fc6178203e3a5e8a05ee8553"
+    },
+    {
+      "file": "annotation-1.3.0.pom",
+      "url": "https://dl.google.com/dl/android/maven2/androidx/annotation/annotation/1.3.0/annotation-1.3.0.pom",
+      "bytes": 1707,
+      "sha1": "8e41994f7c27b40c14f53bf3fa40c84d5d00b13d",
+      "sha256": "049517c5256a4bbc8529fcdc90c4eaaf358180ac205c91660767df26465efbb0"
+    },
+    {
+      "file": "api-13.1.5-sources.jar",
+      "url": "https://repo.maven.apache.org/maven2/dev/rikka/shizuku/api/13.1.5/api-13.1.5-sources.jar",
+      "bytes": 14198,
+      "sha1": "158eaa66e706438e311b72c9299f61aa3305669a",
+      "sha256": "93b2f52a40beded05b6521bae3a423380fd1916b543af6be6ef9d292c1b9cebd"
+    }
+  ]
+}

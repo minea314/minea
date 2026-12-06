@@ -1,0 +1,13 @@
+Sonic Java audio speed and pitch processor
+Copyright 2010, 2011 Bill Cox
+Licensed under Apache License, Version 2.0; see Sonic-LICENSE.txt.
+
+Primary upstream: https://github.com/waywardgeek/sonic
+Pinned revision: b93885dcb70aae50c6f76b0fe4e0868f029a077e
+Source: https://github.com/waywardgeek/sonic/blob/b93885dcb70aae50c6f76b0fe4e0868f029a077e/Sonic.java
+Upstream Sonic.java SHA-256: c23fb313fafa9cdab4c9aa291bfdc2426f33a42d0e19e3e8d1cfd3f85258d7df
+
+Voice Lab modifications: package renamed from sonic to
+kr.happycall.voicelab.audio; added this modification notice.
+The DSP algorithm is otherwise unchanged.
+VoiceAudioEffects.java is an independent bounded WAV integration wrapper.

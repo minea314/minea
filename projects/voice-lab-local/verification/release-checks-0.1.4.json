@@ -1,0 +1,33 @@
+{
+  "version": "0.1.4",
+  "version_code": 5,
+  "same_signing_certificate_as_0_1_3": true,
+  "apk_zip_16k_alignment": true,
+  "native_libraries_unchanged_from_0_1_3": true,
+  "core_sources_identical_to_0_1_3": [
+    "VoiceEngine.java",
+    "VoiceAudioEffects.java",
+    "audio/Sonic.java",
+    "BpeTokenizer.java",
+    "ModelFiles.java",
+    "VoiceProfiles.java"
+  ],
+  "lint_errors": 0,
+  "lint_warnings": 15,
+  "lint_warning_ids": {
+    "ChromeOsAbiSupport": 1,
+    "DataExtractionRules": 1,
+    "StaticFieldLeak": 1,
+    "UsableSpace": 1,
+    "SetTextI18n": 11
+  },
+  "apk_bytes": 26394376,
+  "apk_sha256": "56f7e4e90a58e7860c9acb5c3d02432aed3c864af997fdf1af65cea064858ab8",
+  "preset_review": "six valid unique presets; custom setting recognition; persisted values restored; no emotion prompt injection",
+  "physical_s26_tested": false,
+  "_provenance": {
+    "status": "historical_development_record",
+    "rerun_during_repository_import": false,
+    "note": "Original build, test, APK and signing results are retained as historical evidence, not results of the current repository import."
+  }
+}

@@ -1,0 +1,23 @@
+M5-TTS-50M-ONNX model weights and metadata:
+ASLP-lab / ASLP@NPU and LycheeAI Lab
+https://huggingface.co/ASLP-lab/M5-TTS-50M-ONNX
+Pinned revision: 6a009494173b36257c1dc8611625956de08b27f3
+License: Apache-2.0, see Apache-2.0.txt.
+The model is downloaded from its official repository, not embedded in the APK.
+The Qwen-derived codec retains its upstream notice in Qwen-codec-NOTICE.txt.
+
+ONNX Runtime Android 1.24.3:
+Copyright (c) Microsoft Corporation. MIT License.
+https://github.com/microsoft/onnxruntime
+Maven coordinate: com.microsoft.onnxruntime:onnxruntime-android:1.24.3
+See ONNXRuntime-LICENSE.txt. Third-party notices were extracted unmodified
+from the matching official onnxruntime-1.24.3.jar artifact. That consolidated
+notice may include optional desktop providers not compiled into this ARM64 APK.
+
+Gradle wrapper 8.13:
+Copyright Gradle, Inc. and contributors. Apache-2.0.
+https://github.com/gradle/gradle
+
+The Android UI, downloader, reference profiles, audio utilities, tokenizer,
+NPY reader and inference client in this project were independently authored
+for this prototype. Upstream M5 Android Java source is not redistributed.

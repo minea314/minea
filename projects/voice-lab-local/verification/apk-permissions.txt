@@ -1,0 +1,5 @@
+ARCHIVED DEVELOPMENT RECORD — not regenerated for this repository import. APK/signature details refer to the original artifact.
+
+package: kr.happycall.voicelab
+uses-permission: name='android.permission.RECORD_AUDIO'
+uses-permission: name='android.permission.INTERNET'

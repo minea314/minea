@@ -1,0 +1,35 @@
+# Local build outputs and caches
+**/build/
+**/.gradle/
+**/bin/
+**/obj/
+**/__pycache__/
+**/.idea/
+**/node_modules/
+*.class
+*.pyc
+*.apk
+*.aab
+*.exe
+
+# Local credentials, signing keys and device data
+.env
+.env.*
+!.env.example
+**/local.properties
+**/key.properties
+**/keystore.properties
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+**/employee.dat
+**/private/
+**/recordings/
+**/voice-profiles/
+**/.local-signing/
+
+# Operating system files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,18 @@
+ControlModelTest PASS: 329 assertions in 9 behavior groups.
+Tuning 130.812783 Hz -> 130.812783 Hz (0.00000 cents)
+Tuning 261.625565 Hz -> 261.625565 Hz (0.00000 cents)
+Tuning 440.000000 Hz -> 440.000000 Hz (-0.00000 cents)
+Tuning 880.000000 Hz -> 879.999995 Hz (-0.00001 cents)
+Tuning 1046.502260 Hz -> 1046.502246 Hz (-0.00002 cents)
+Tuning 2093.004520 Hz -> 2093.004507 Hz (-0.00001 cents)
+Tuning 4186.009040 Hz -> 4186.008131 Hz (-0.00038 cents)
+Rapid parameter / gate sweep: max absolute sample 0.489183 (bound 0.86)
+Alias rejection: fundamental 0.277133, aliased 12th 0.000000000
+PASS: tuning, initial silence, finite release, headroom, invalid-input handling, anti-aliasing
+PCM transition: 32 measured periods, maximum contour error 0.0431 cents
+SynthGlideTest PASS: 10681 assertions in 6 response groups.
+PASS Samsung angle parser: 29 format, timestamp, monotonicity and invalid-input checks
+PASS character motion: 404 physical mapping and time-based smoothing checks
+PASS Shizuku transport state: 22 valid/error/invalid-state checks
+PASS startup unfold policy: 88 physical-posture/consent/dismissal/timeout checks
+PASS portrait rotation policy: 273 posture/dwell/no-landscape/lifecycle/clock checks

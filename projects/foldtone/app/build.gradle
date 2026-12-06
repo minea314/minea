@@ -1,0 +1,31 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'com.minelab.foldtone'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'com.minelab.foldtone'
+        minSdk 30
+        targetSdk 35
+        versionCode 7
+        versionName '1.5.1'
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+    buildTypes {
+        release { minifyEnabled false }
+    }
+    packaging {
+        resources {
+            merges += ['META-INF/services/**', 'META-INF/com.android.tools/proguard/coroutines.pro']
+        }
+    }
+}
+
+dependencies {
+    implementation 'dev.rikka.shizuku:api:13.1.5'
+    implementation 'dev.rikka.shizuku:provider:13.1.5'
+    implementation 'androidx.window:window:1.5.1'
+    implementation 'androidx.window:window-java:1.5.1'
+}

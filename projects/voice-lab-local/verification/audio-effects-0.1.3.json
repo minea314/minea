@@ -1,0 +1,74 @@
+{
+  "checks_passed": 52,
+  "physical_phone_tested": false,
+  "observations": [
+    {
+      "case": "slow",
+      "seconds": 5.004167,
+      "expected_seconds": 5.0,
+      "hz": 180.09,
+      "expected_hz": 180.0,
+      "elapsed_ms": 53.214
+    },
+    {
+      "case": "fast",
+      "seconds": 3.073417,
+      "expected_seconds": 3.076923,
+      "hz": 179.865,
+      "expected_hz": 180.0,
+      "elapsed_ms": 8.046
+    },
+    {
+      "case": "pitch_up",
+      "seconds": 4.000542,
+      "expected_seconds": 4.0,
+      "hz": 214.159,
+      "expected_hz": 214.057,
+      "elapsed_ms": 22.676
+    },
+    {
+      "case": "pitch_down",
+      "seconds": 3.994542,
+      "expected_seconds": 4.0,
+      "hz": 151.295,
+      "expected_hz": 151.361,
+      "elapsed_ms": 13.914
+    },
+    {
+      "case": "combined",
+      "seconds": 3.331625,
+      "expected_seconds": 3.333333,
+      "hz": 196.242,
+      "expected_hz": 196.291,
+      "elapsed_ms": 15.457
+    },
+    {
+      "case": "tail_lift",
+      "seconds": 3.939333,
+      "early_hz": 180.0,
+      "late_hz": 195.598,
+      "max_adjacent_jump": 0.021606,
+      "elapsed_ms": 9.224
+    },
+    {
+      "case": "maximum",
+      "seconds": 49.909333,
+      "elapsed_ms": 81.395
+    },
+    {
+      "case": "actual_model_speech",
+      "seconds": 5.191417,
+      "rms": 0.050993,
+      "peak": 0.422333,
+      "clipped_samples": 0,
+      "elapsed_ms": 19.46
+    }
+  ],
+  "sonic_revision": "b93885dcb70aae50c6f76b0fe4e0868f029a077e",
+  "speech_reference": "Internal official reference used to synthesize prior screenshot target; not user recording",
+  "_provenance": {
+    "status": "historical_development_record",
+    "rerun_during_repository_import": false,
+    "note": "Original build, test, APK and signing results are retained as historical evidence, not results of the current repository import."
+  }
+}

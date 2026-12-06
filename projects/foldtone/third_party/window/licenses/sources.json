@@ -1,0 +1,45 @@
+[
+  {
+    "file": "licenses/KOTLIN-LICENSE.txt",
+    "url": "https://raw.githubusercontent.com/JetBrains/kotlin/v2.0.21/license/LICENSE.txt",
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "bytes": 11358
+  },
+  {
+    "file": "licenses/KOTLIN-NOTICE.txt",
+    "url": "https://raw.githubusercontent.com/JetBrains/kotlin/v2.0.21/license/NOTICE.txt",
+    "sha256": "0b09a83d3ef7795c7dec65e815866597c066c53898f2852a76599b8f5552941a",
+    "bytes": 482
+  },
+  {
+    "file": "licenses/COROUTINES-LICENSE.txt",
+    "url": "https://raw.githubusercontent.com/Kotlin/kotlinx.coroutines/1.8.1/LICENSE.txt",
+    "sha256": "b1febe6399dffb10d19d35e7663ab16300c93cb0476a94115df1cc0097a8ffd8",
+    "bytes": 11398
+  },
+  {
+    "file": "licenses/JETBRAINS-ANNOTATIONS-LICENSE.txt",
+    "url": "https://raw.githubusercontent.com/JetBrains/java-annotations/23.0.0/LICENSE.txt",
+    "sha256": "8c1e966c7855fb54027bcaf6ebe7a43abe4785791e8cf9148c363761d493d097",
+    "bytes": 11352
+  },
+  {
+    "file": "licenses/JSPECIFY-LICENSE.txt",
+    "url": "https://raw.githubusercontent.com/jspecify/jspecify/v1.0.0/LICENSE",
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "bytes": 11358
+  },
+  {
+    "file": "licenses/GUAVA-PARENT.pom",
+    "url": "https://repo.maven.apache.org/maven2/com/google/guava/guava-parent/26.0-android/guava-parent-26.0-android.pom",
+    "sha256": "f8698ab46ca996ce889c1afc8ca4f25eb8ac6b034dc898d4583742360016cc04",
+    "bytes": 10180
+  },
+  {
+    "file": "licenses/ANDROIDX-LICENSE.txt",
+    "sourceArtifact": "androidx.window-window-1.5.1.aar",
+    "sourceArchivePath": "META-INF/androidx/window/window/LICENSE.txt",
+    "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+    "bytes": 10175
+  }
+]

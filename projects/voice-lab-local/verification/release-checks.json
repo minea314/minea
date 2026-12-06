@@ -1,0 +1,54 @@
+{
+  "version": "0.1.0",
+  "package": "kr.happycall.voicelab",
+  "model_revision": "6a009494173b36257c1dc8611625956de08b27f3",
+  "apk_bytes": 19888665,
+  "apk_sha256": "3c3d353464fb35a9306bf067c844c93aeb184483069b141fcb4d8a5e51f42d28",
+  "signature": "Verifies\nVerified using v1 scheme (JAR signing): false\nVerified using v2 scheme (APK Signature Scheme v2): true\nVerified using v3 scheme (APK Signature Scheme v3): false\nVerified using v3.1 scheme (APK Signature Scheme v3.1): false\nVerified using v4 scheme (APK Signature Scheme v4): false\nVerified for SourceStamp: false\nNumber of signers: 1\nSigner #1 certificate DN: CN=Voice Lab Prototype, O=Local Development, C=KR\nSigner #1 certificate SHA-256 digest: 059a7d71317de8a637c033d77a6af478a5df9d2d3fae32e9c82073e779cb55c5\nSigner #1 certificate SHA-1 digest: f47f18144a15efb1efba55d84ab51d8c79858995\nSigner #1 certificate MD5 digest: b9dab23b817118cdf703e2129e9524b5\nSigner #1 key algorithm: RSA\nSigner #1 key size (bits): 2048\nSigner #1 public key SHA-256 digest: 6e95bebfaec31ad35f19cc74117220df15a11bc634affacfb2f54031c4e66aac\nSigner #1 public key SHA-1 digest: 47164cf71236964d59611072e3254ad42a097478\nSigner #1 public key MD5 digest: 01d7594f095fdd82bbbcc3997dbaf14f",
+  "apk_16k_zip_alignment": true,
+  "arm64_elf_alignment": "0x4000 for all PT_LOAD in both native libraries",
+  "lint_errors": 0,
+  "lint_warnings": 10,
+  "lint_warning_ids": [
+    "ChromeOsAbiSupport",
+    "DataExtractionRules",
+    "SetTextI18n",
+    "UsableSpace"
+  ],
+  "tokenizer_parity_cases": 114,
+  "audio_profile_checks": 20,
+  "downloader_checks_with_live_resume": 27,
+  "host_native_result": {
+    "frames": 46,
+    "provider": "onnxruntime_cpu_local",
+    "audioSeconds": 3.58,
+    "truncated": false,
+    "elapsedSeconds": 11.398884146
+  },
+  "host_wave_signal": {
+    "sample_rate": 24000,
+    "channels": 1,
+    "pcm_bits": 16,
+    "samples": 85920,
+    "audio_seconds": 3.58,
+    "peak": 0.62225341796875,
+    "rms": 0.08742422665178674,
+    "nonzero_samples": 85830,
+    "clipped_samples": 0
+  },
+  "android_device_executed": false,
+  "device_tests_pending": [
+    "microphone",
+    "MediaCodec M4A import",
+    "playback",
+    "SAF export",
+    "speaker similarity",
+    "Korean pronunciation",
+    "S26 latency/thermal behavior"
+  ],
+  "_provenance": {
+    "status": "historical_development_record",
+    "rerun_during_repository_import": false,
+    "note": "Original build, test, APK and signing results are retained as historical evidence, not results of the current repository import."
+  }
+}
